@@ -28,6 +28,7 @@ Requires:	php-curl
 Requires:	php-mysql
 Requires:	ices
 
+BuildRequires:	make
 %description
 Tunez in an mp3/ogg jukebox that works with a voting system that users access
 through a web interface.  Each registered user can vote for the tracks he
