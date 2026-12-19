@@ -8,7 +8,7 @@
 Summary: MP3/Ogg Vorbis jukebox that works with a voting system
 Name:    tunez
 Version: 1.21
-Release: 14
+Release: 15
 Source0: %{name}-%{version}.tar.bz2
 Source1: configure_tunez
 Source2: README.urpmi.tunez
@@ -38,10 +38,10 @@ on the setup.
 
 %prep
 %setup -q
-%patch0 -p0
-%patch1 -p0
-%patch2 -p0
-%patch3 -p0
+%patch 0 -p0
+%patch 1 -p0
+%patch 2 -p0
+%patch 3 -p0
 
 %build
 make -C detach-1.2
